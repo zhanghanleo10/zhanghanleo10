@@ -11,4 +11,4 @@
 
 I’m **Zhang Han**, an AI Infra engineer focused on **AI inference**. I lead work on **vLLM-GR**, which brings generative recommendation to vLLM.
 
-I also have a strong interest in training systems. My background includes building AI compilers with **MLIR** and developing custom kernels, operating systems, and LLVM backends.
+I also have a strong interest in training systems. My background includes building AI compilers with **MLIR** and developing custom kernels, operating systems, and LLVM backends. I’ve also written device drivers and firmware for chips.

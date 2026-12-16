@@ -9,6 +9,6 @@
   <img src="./assets/light.gif" alt="Zhang Han · AI infrastructure for training and inference · Current focus · vLLM-GR" width="100%">
 </picture>
 
-I’m **Zhang Han**. I’m deeply interested in **AI training and inference systems**. I’m currently responsible for **vLLM-GR**, which brings generative recommendation to vLLM.
+I’m **Zhang Han**, a compiler engineer with a strong interest in **AI training and inference systems**. I currently lead work on **vLLM-GR**, which brings generative recommendation to vLLM.
 
-I specialize in building AI compilers with **MLIR** and have also worked on custom kernels. My background includes OS and LLVM backend development.
+I specialize in building AI compilers with **MLIR**. My experience also includes developing custom kernels, operating systems, and LLVM backends.

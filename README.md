@@ -6,9 +6,9 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/dark-compact.gif">
   <source media="(max-width: 600px)" srcset="./assets/light-compact.gif">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.gif">
-  <img src="./assets/light.gif" alt="Zhang Han · AI inference and MLIR · Current focus · vLLM-GR" width="100%">
+  <img src="./assets/light.gif" alt="Zhang Han · AI infrastructure for training and inference · Current focus · vLLM-GR" width="100%">
 </picture>
 
-I’m **Zhang Han**. I work on the AI inference software stack and am currently responsible for **vLLM-GR**, which brings generative recommendation to vLLM.
+I’m **Zhang Han**. I work on **AI infrastructure** for model training and inference. I’m currently responsible for **vLLM-GR**, which brings generative recommendation to vLLM.
 
-I specialize in building AI compilers with **MLIR**. I’ve worked on operating systems and LLVM backends, and I’m familiar with chip architecture, low-level software, and AI-based image signal processing (AI-ISP) algorithms.
+I specialize in building AI compilers with **MLIR** and have also worked on custom kernels. My background includes OS and LLVM backend development. I’m also familiar with chip architecture, low-level software, and AI-ISP algorithms.
